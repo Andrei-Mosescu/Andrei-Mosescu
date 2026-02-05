@@ -57,15 +57,19 @@ Client-server Java application using REST, WebSockets and JavaFX.
 ## 🛠️ Tech Stack
 
 **Languages**
+
 Python • Java • C++ • JavaScript • SQL
 
 **ML / Data / Scientific**
+
 NumPy • Matplotlib • Network Science • Topological Data Analysis
 
 **Quantum**
+
 Qiskit • Mitiq • IBM Quantum Runtime
 
 **Backend / DevOps**
+
 Node.js • React • Docker • PostgreSQL • Terraform
 
 ---
