@@ -2,7 +2,7 @@
 
 🎓 BSc Computer Science & Engineering @ TU Delft  
 🔬 Minor in Quantum Science & Quantum Information  
-💡 Interested in Data Science, Quantum Computing, Quantitative Finance and Philosophy  
+💡 Interested in Data Science, Quantum Computing and Philosophy  
 
 ---
 
